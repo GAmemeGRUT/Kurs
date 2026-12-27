@@ -4,9 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Главный класс программы «Справочная автовокзала: расписание движения автобусов».
- */
 public class Main {
     private static final String APP_TITLE = "=== СПРАВОЧНАЯ АВТОВОКЗАЛА: РАСПИСАНИЕ ДВИЖЕНИЯ АВТОБУСОВ ===";
     public static void main(String[] args) {
