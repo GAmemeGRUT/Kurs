@@ -2,7 +2,7 @@ package busstation;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Scanner;
+import java.util.Scanner; 
 
 public class Main {
     private static final String APP_TITLE = "=== СПРАВОЧНАЯ АВТОВОКЗАЛА: РАСПИСАНИЕ ДВИЖЕНИЯ АВТОБУСОВ ===";
