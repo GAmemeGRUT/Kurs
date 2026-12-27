@@ -8,9 +8,6 @@ import java.util.Base64;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Модуль авторизации, регистрации и криптографической защиты паролей.
- */
 public class AuthService {
     private static final String HASH_ALGORITHM = "SHA-256";
     private static final int SALT_LENGTH_BYTES = 16;
