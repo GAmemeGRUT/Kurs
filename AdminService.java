@@ -3,9 +3,6 @@ package busstation;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Модуль администратора для управления учетными записями пользователей.
- */
 public class AdminService {
     private static final String TABLE_LINE = "-----------------------------------------------------------------";
     private static final String TABLE_HEADER = "| %-3s | %-18s | %-12s | %-18s |%n";
