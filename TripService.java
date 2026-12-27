@@ -6,9 +6,6 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Модуль редактирования, поиска, сортировки и выполнения индивидуального задания.
- */
 public class TripService {
     private static final int MINUTES_IN_DAY = 1440;
     private static final int MIN_ADVANCE_MINUTES = 720; // 12 часов
