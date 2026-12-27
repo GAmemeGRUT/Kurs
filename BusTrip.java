@@ -3,9 +3,6 @@ package busstation;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 
-/**
- * Класс, описывающий автобусный рейс в расписании.
- */
 public class BusTrip {
     public static final DateTimeFormatter TIME_FORMATTER = DateTimeFormatter.ofPattern("HH:mm");
     private static final String DELIMITER = ";";
