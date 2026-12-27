@@ -4,9 +4,6 @@ import java.time.LocalTime;
 import java.time.format.DateTimeParseException;
 import java.util.Scanner;
 
-/**
- * Модуль для безопасного считывания и проверки пользовательского ввода.
- */
 public class InputValidator {
     private static final String FORBIDDEN_SYMBOL = ";";
     private static final String ERR_NOT_INT = "Ошибка: необходимо ввести целое число!";
