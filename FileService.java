@@ -4,9 +4,6 @@ import java.io.*;
 import java.time.LocalTime;
 import java.util.List;
 
-/**
- * Модуль чтения и записи данных в текстовые файлы.
- */
 public class FileService {
     private static final String FILE_OF_ACCOUNTS = "accounts.txt";
     private static final String FILE_OF_TRIPS = "bus_schedule.txt";
