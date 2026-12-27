@@ -1,8 +1,5 @@
 package busstation;
 
-/**
- * Класс, описывающий учетную запись пользователя системы.
- */
 public class User {
     public static final int ROLE_USER = 0;
     public static final int ROLE_ADMIN = 1;
